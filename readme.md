@@ -50,10 +50,3 @@ python ackermann_sim.py
 ackermann_sim.py   # Main simulation file
 README.md          # This file
 ```
-
-## Future Plans
-
-- Autonomous navigation
-- Path planning integration
-- Trajectory visualization with Matplotlib
-- Custom URDF vehicle model
